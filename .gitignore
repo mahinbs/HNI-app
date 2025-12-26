@@ -32,6 +32,9 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+.env.production
+.env.development
 
 # typescript
 *.tsbuildinfo
@@ -41,3 +44,25 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Web build output
+web/out/
+web/dist/
+web/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Vercel
+.vercel/
+
+# Auto-generated files
+web/auto-imports.d.ts
